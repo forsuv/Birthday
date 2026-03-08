@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Special Access 💌</title>
+  <style>
+    body {
+      background: #ffdee9;
+      font-family: Poppins, sans-serif;
+      color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+  background: rgba(255,255,255,0.85);
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  width: 300px;
+
+  border: 2px solid #ff6b81;
+  outline: 4px solid rgba(255, 107, 129, 0.25);
+  outline-offset: -8px;
+}
+
+    input {
+  padding: 10px;
+  width: 90%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 15px;
+  outline: none;
+}
+
+input:focus {
+  border: 2px solid #ff6b81;
+}
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #ff6b81;
+      color: white;
+      font-size: 16px;
+    }
+
+    #error {
+      color: red;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h2> Enter the password! </h2>
+    <p>Only for you 👀</p>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <br>
+
+    <button onclick="checkPassword()">Enter</button>
+    <p id="error"></p>
+  </div>
+
+<script>
+  function checkPassword() {
+    var pass = document.getElementById("password").value;
+
+    if (pass === "Suv.pdm0309") {
+      window.location.href = "irthday.html";
+    } else {
+      document.getElementById("error").innerText = "Wrong password 😅";
+    }
+  }
+</script>
+</body>
+</html>
